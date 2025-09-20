@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        *{
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+        body{
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            width: 100%;
+        }
+        h1{
+            /* position: absolute;
+            top: 50%;
+            left: 50%; */
+            font-size: 100px;
+            font-family: 'Courier New', Courier, monospace;
+            animation-name: pageLoadAnimation;
+            animation-duration: 4s;
+            /* animation-iteration-count: infinite; */
+            animation-delay: 1s;
+            color: transparent;
+            animation-fill-mode: both;
+        }
+
+        @keyframes pageLoadAnimation {
+            from{
+                color: transparent;
+                transform: translate(-100px, 0px);
+            }
+            to{
+                color: black;
+                transform: translate(0px, 0px);
+            }
+        }
+    </style>
+</head>
+<body>
+    <h1>The Heading</h1>
+</body>
+</html>
